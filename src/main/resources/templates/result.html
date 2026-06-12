@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Loan Result</title>
+</head>
+<body>
+
+    <h1>Loan Application Result</h1>
+    
+
+    <p>Application ID:
+        <span th:text="${loanApplication.id}"></span>
+    </p>
+
+    <p>Name:
+        <span th:text="${loanApplication.name}"></span>
+    </p>
+
+    <p>Status:
+        <span th:text="${loanApplication.status}"></span>
+    </p>
+
+    <p>Reason:
+        <span th:text="${loanApplication.reason}"></span>
+    </p>
+
+</body>
+</html>
